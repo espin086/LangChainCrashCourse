@@ -1,3 +1,5 @@
+> **Moved.** This repo is archived. The code and its full history now live in [espin086/learning/langchain-crash-course](https://github.com/espin086/learning/tree/main/langchain-crash-course).
+
 # LangChainCrashCourse
 
 Scripts written while following along with LangChain crash-course videos on YouTube. It is a
